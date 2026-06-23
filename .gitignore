@@ -1,0 +1,9 @@
+# Bỏ qua node_modules ở mọi thư mục con
+node_modules/
+
+# Bỏ qua các file môi trường
+.env
+.env.local
+
+# Bỏ qua thư mục build của React
+dist/
